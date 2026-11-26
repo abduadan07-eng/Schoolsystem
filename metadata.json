@@ -1,0 +1,6 @@
+{
+  "name": "Amal School",
+  "description": "Offline-first & cloud-synced School Management System for Amal School with Admin, Teacher, Parent, and Student portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
